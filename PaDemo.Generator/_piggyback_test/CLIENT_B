@@ -1,0 +1,4 @@
+<<<local>>>
+0 traffic_volume bytes_per_sec=950742;;;; allows=570;;;; denies=64;;;; - traffic normal: bytes/s=950742, allows=570, denies=64
+1 deny_spike_detector denies=64;;;; denies_per_min=64;;;; top_offender_denies=26;;;; - deny spike: denies=64, denies/min=64, top_src=10.20.0.20(26)
+1 firewall_insight allows=570;;;; denies=64;;;; drops=18;;;; bytes_allowed=56839327;;;; bytes_denied=166950;;;; trust_to_untrust_denies=64;;;; risk_score=100;;;; top_offender_denies=26;;;; - deny spike: denies=64, top_src=10.20.0.20(26), top_rule=B-Block-Bad

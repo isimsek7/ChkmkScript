@@ -1,0 +1,17 @@
+﻿{
+    "logPath": "./_data/traffic.log",
+    "windowSeconds": 60,
+    "clients": [
+        {
+            "name": "CLIENT_A",
+            "subnets": [ "10.10.0.0/16" ],
+            "zones": [ "CLIENT_A_TRUST", "CLIENT_A_UNTRUST" ]
+        },
+        {
+            "name": "CLIENT_B",
+            "subnets": [ "10.20.0.0/16" ],
+            "zones": [ "CLIENT_B_TRUST", "CLIENT_B_UNTRUST" ]
+        }
+    ],
+    "fallbackClient": "UNKNOWN_CLIENT"
+}

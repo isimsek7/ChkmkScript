@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaDemo.Generator", "PaDemo.Generator\PaDemo.Generator.csproj", "{B40F88FC-9DCD-4A61-BF74-163C56F45E22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaDemo.Collector", "PaDemo.Collector\PaDemo.Collector.csproj", "{64551162-E462-4231-A0E9-69EC8A9EF418}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "config", "config", "{877B5969-FC40-4013-BB05-880E098536E1}"
+	ProjectSection(SolutionItems) = preProject
+		client-map.json = client-map.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B40F88FC-9DCD-4A61-BF74-163C56F45E22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B40F88FC-9DCD-4A61-BF74-163C56F45E22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B40F88FC-9DCD-4A61-BF74-163C56F45E22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B40F88FC-9DCD-4A61-BF74-163C56F45E22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64551162-E462-4231-A0E9-69EC8A9EF418}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64551162-E462-4231-A0E9-69EC8A9EF418}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64551162-E462-4231-A0E9-69EC8A9EF418}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64551162-E462-4231-A0E9-69EC8A9EF418}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C6600DF-277A-4DEE-914F-AD3585C4BA69}
+	EndGlobalSection
+EndGlobal

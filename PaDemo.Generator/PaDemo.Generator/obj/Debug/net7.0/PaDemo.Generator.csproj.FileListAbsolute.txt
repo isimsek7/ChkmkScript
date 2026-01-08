@@ -1,0 +1,15 @@
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/bin/Debug/net7.0/PaDemo.Generator
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/bin/Debug/net7.0/PaDemo.Generator.deps.json
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/bin/Debug/net7.0/PaDemo.Generator.runtimeconfig.json
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/bin/Debug/net7.0/PaDemo.Generator.dll
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/bin/Debug/net7.0/PaDemo.Generator.pdb
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.csproj.AssemblyReference.cache
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.AssemblyInfoInputs.cache
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.AssemblyInfo.cs
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.csproj.CoreCompileInputs.cache
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.dll
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/refint/PaDemo.Generator.dll
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.pdb
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/PaDemo.Generator.genruntimeconfig.cache
+/Users/ismailsimsek/Projects/PaDemo.Generator/PaDemo.Generator/obj/Debug/net7.0/ref/PaDemo.Generator.dll
